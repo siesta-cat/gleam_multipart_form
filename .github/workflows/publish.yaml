@@ -46,7 +46,7 @@ jobs:
           echo "pushed_tag=$pushed_tag" >> $GITHUB_OUTPUT
       - name: Create Github release
         if: steps.tag.outputs.pushed_tag == 'true'
-        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
         with:
           generate_release_notes: true
           make_latest: true
